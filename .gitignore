@@ -1,0 +1,6 @@
+.DS_Store
+.contentFlavour
+.contentVisibility
+.localized
+*.bak
+*.bak-*
